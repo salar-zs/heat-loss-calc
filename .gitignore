@@ -1,0 +1,7 @@
+__pycache__/
+*.pyc
+*.un~
+*~
+Thumbs.db
+.vscode/
+temperature_profile.png
